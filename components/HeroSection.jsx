@@ -10,11 +10,11 @@ const playfair = Playfair_Display({
 
 export default function HeroSection() {
   return (
-    <section className="bg-[url('/bg-image.jpg')] h-screen bg-cover bg-black/30 bg-blend-multiply p-3">
+    <section className="bg-[url('/bg-image.jpg')] h-screen bg-cover bg-black/30 bg-blend-multiply py-3 px-2">
       <Navbar />
       <div className="flex flex-col items-center justify-center mt-30">
         <h1
-          className={`${playfair.className} text-white text-5xl md:text-7xl text-center capitalize tracking-wider`}
+          className={`${playfair.className} text-white text-[40px] md:text-7xl text-center capitalize`}
         >
           Curated Luxury. <br /> Exceptional Living.
         </h1>
@@ -26,10 +26,10 @@ export default function HeroSection() {
           className="text-sm bg-white text-black rounded-3xl py-2 px-6 font-medium hover:bg-slate-200 mt-5 transition transform duration-300 hover:scale-105
 "
         >
-          Explore Now
+          Discover Properties
         </Link>
 
-        <div className="flex flex-wrap gap-6 md:gap-20 mt-20 md:mt-40 border border-white/20 rounded-lg backdrop-blur-md py-6 md:py-10 px-6 md:px-14 bg-white/10 items-center justify-center md:justify-start">
+        <div className="hidden md:flex flex-wrap gap-6 md:gap-20 mt-20 md:mt-40 border border-white/20 rounded-lg backdrop-blur-md py-6 md:py-10 px-6 md:px-14 bg-white/10 items-center justify-center md:justify-start">
           <div className="flex flex-col gap-2 text-white w-full sm:w-auto">
             <p className="ml-1">Category</p>
             <select name="" id="" className="font-bold">
