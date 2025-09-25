@@ -10,7 +10,7 @@ const playfair = Playfair_Display({
 
 export default function HeroSection() {
   return (
-    <section className="bg-[url('/bg-image.jpg')] bg-cover bg-black/30 bg-blend-multiply p-3">
+    <section className="bg-[url('/bg-image.jpg')] h-screen bg-cover bg-black/30 bg-blend-multiply p-3">
       <Navbar />
       <div className="flex flex-col items-center justify-center mt-30">
         <h1
